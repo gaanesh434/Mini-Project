@@ -1,0 +1,16 @@
+Client_Name,Ticker,Shares,Performance_YTD,Risk_Profile
+John Smith,AAPL,150,12.5,Moderate
+John Smith,MSFT,80,8.3,Moderate
+John Smith,TSLA,25,-15.2,Moderate
+Sarah Johnson,NVDA,200,45.7,Aggressive
+Sarah Johnson,GOOGL,50,6.1,Aggressive
+Sarah Johnson,AMD,120,-8.4,Aggressive
+Michael Chen,AMZN,30,-3.8,Conservative
+Michael Chen,JPM,100,11.4,Conservative
+Michael Chen,BND,250,3.2,Conservative
+Emily Davis,VTI,500,9.2,Moderate
+Emily Davis,VXUS,200,4.1,Moderate
+David Park,TSLA,50,-22.5,Aggressive
+David Park,COIN,80,-35.8,Aggressive
+Lisa Wang,BRK.B,40,7.6,Conservative
+Lisa Wang,VTI,300,9.2,Conservative
